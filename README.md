@@ -140,6 +140,16 @@ git clone YOUR_GITHUB_REPOSITORY_URL
 ## 👨‍💻 Developer
 
 Developed as a personal learning project to improve C# programming, Windows Forms development, database management, and English vocabulary learning.
+## 📸 Screenshots
+
+### Dashboard
+![Dashboard](Screenshots/dashboard.png)
+
+### Add New Word
+![Add New Word](Screenshots/add-word.png)
+
+### Study Practice
+![Study Practice](Screenshots/study-practice.png)
 
 ## 📄 License
 
