@@ -1,0 +1,3 @@
+C:\Users\LYHEAN-PC\Downloads\VocabManager\VocabManager.pdb
+C:\Users\LYHEAN-PC\Downloads\VocabManager\e_sqlite3.dll
+C:\Users\LYHEAN-PC\Downloads\VocabManager\VocabManager.exe
